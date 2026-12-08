@@ -1,7 +1,7 @@
 body {
-    background-image: url(assets/bckg.jpg);
-    background-size: cover;       /* Scales the image to fill the container without stretching */
-    background-position: center;  /* Centers the image inside the element */
+    background-image: url(assets/bckg.JPG);
+    background-size: cover;      
+    background-position: center;  
     background-repeat: no-repeat;     
     background-attachment: fixed;
     font-family: sans-serif;
