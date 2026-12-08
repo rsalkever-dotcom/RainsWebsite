@@ -1,0 +1,91 @@
+body {
+    background-image: url(assets/glitter.jpg);
+    background-size: 400px;
+    font-family: "Lucida Console", "Courier New";
+}
+
+
+
+ul {
+    color: black;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+
+}
+
+li.bar {
+    float: left;
+}
+
+li.bar a {
+    color: black;
+    padding: 5px;
+    text-decoration: none;
+}
+
+li.bar a:hover {
+    border: dotted rgb(0, 255, 187);
+
+}  
+
+.intro {
+    margin-left: 0;
+    border: dotted rgb(0, 0, 0);
+    color: black;
+    padding: 10px;
+    background-color: rgba(182, 242, 195);
+}
+
+
+
+.friendsDiv{
+    width: fit-content;
+    padding: 10px;
+}
+
+.friendsPic {
+    width: 400px;
+    border: dotted 5px rgb(0, 255, 187);
+}
+
+.friendstxt {
+    width: 400px;
+    border: dashed rgb(37, 138, 111);
+    padding: 5px;
+    background-color: rgba(182, 242, 195);
+}
+
+.container {
+    display: flex;
+    width: 1300px;
+    float: left;
+    display: flex;
+
+    
+}
+
+.image {
+    display: block;
+    height: auto;
+    width: 49%;
+    border: 5px solid white;
+    float: right;
+}
+
+
+    
+.image1 {
+    width: 49%;
+    border: 5px solid white;
+    float: right; 
+    display:block;
+    }
+
+.picCol {
+    width: 420px;
+    height: fit-content;
+    padding: 10px;
+    display: block;
+}
