@@ -1,0 +1,158 @@
+body {
+    background-image: url(assets/bckg.JPG);
+    background-color: lightblue;
+    background-size: cover;      
+    background-position: center;  
+    background-repeat: no-repeat;     
+    background-attachment: fixed;
+    font-family: sans-serif;
+}
+
+h1 {
+    border: 10px double black;
+    background-color: white;
+    width: 40%;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, .5);
+    border: 3px double white;
+    position: fixed;
+    width: 98%;
+}
+
+li.bar {
+    float: left;
+}
+
+li.bar a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+li.bar a:hover {
+    background-color: #111;
+}  
+
+li.score {
+    float: right;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    padding-right: 16px;
+    display: flex;
+}
+
+
+li.score a {
+    display: flex;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+li.score a:hover {
+    border: dotted rgb(0, 255, 187);
+    color: rgb(0, 255, 187);
+}  
+
+.intro {
+    margin-left: 0;
+    background: white;
+    border: 5px solid black;
+    color: black;
+    padding: 10px;
+    line-height: 1.5;
+}
+
+.leftpic {
+    width: 49%;
+    border: 5px solid white;
+}
+
+.rightpic {
+    width: 49%;
+    border: 5px solid white;
+    float: right;
+}
+
+.lefttext {
+    float: left;
+    background: white;
+    border: 5px solid black;
+    color: black;
+    padding: 10px;
+    line-height: 1.5;
+    width: 47%;
+
+}
+
+.righttext {
+    float: right;
+    background: white;
+    border: 5px solid black;
+    color: black;
+    padding: 10px;
+    line-height: 1.5;
+    width: 47%;
+
+}
+
+.friendsleft {
+    width: 400px;
+    border: 5px solid white;
+    float:left;
+    background-color:white;
+}
+
+.friendscenter {    
+    width: 400px;
+    border: 5px solid white;
+    background-color:white;
+}
+
+.friendsright {
+    width: 400px;
+    border: 5px solid white;
+    float:right;
+    background-color:white;
+
+}
+
+.container {
+  position: relative;
+  width: 100%; 
+    
+}
+
+.image {
+    display: block;
+    height: auto;
+    width: 49%;
+    border: 5px solid white;
+    float: right;
+}
+
+
+    
+.image1 {
+    width: 49%;
+    border: 5px solid white;
+    float: right; 
+    display:block;
+    }
+
+.picRow {
+    width: 100%;
+    height: fit-content;
+    padding: 10px;
+    overflow: auto;
+}
