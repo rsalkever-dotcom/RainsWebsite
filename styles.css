@@ -1,5 +1,6 @@
 body {
     background-image: url(assets/bckg.JPG);
+    background-color: lightblue;
     background-size: cover;      
     background-position: center;  
     background-repeat: no-repeat;     
