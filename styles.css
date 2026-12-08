@@ -1,7 +1,8 @@
 body {
     background-image: url(assets/bckg.jpg);
-    min-height: 400px; 
-    width: 100%;
+    background-size: cover;       /* Scales the image to fill the container without stretching */
+    background-position: center;  /* Centers the image inside the element */
+    background-repeat: no-repeat;     
     background-attachment: fixed;
     font-family: sans-serif;
 }
